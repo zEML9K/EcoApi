@@ -6,13 +6,13 @@ const router = express.Router();
 
 router.post('/', async (req, res) => {
     try {
-        const { name, city, latitude, longitude } = req.body ?? {};
+        const { name, city, latitude, longitude, code, population, settlement_type } = req.body ?? {};
 
         if (!name || !city || latitude === undefined || longitude === undefined) {
             return res.status(400).json({ success: false, error: 'Відсутні обов\'язкові поля' });
         }
 
-        const newStation = new Station({ name, city, latitude, longitude });
+        const newStation = new Station({ name, city, latitude, longitude, code, population, settlement_type });
         await newStation.save();
 
         res.status(201).json({ success: true, data: newStation });

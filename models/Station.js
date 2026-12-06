@@ -23,6 +23,20 @@ const StationSchema = new mongoose.Schema({
         min: -180,
         max: 180
     },
+    code: {
+        type: String,
+        trim: true,
+        unique: true,
+        sparse: true
+    },
+    population: {
+        type: Number,
+        min: 0
+    },
+    settlement_type: {
+        type: String,
+        enum: ['village', 'town', 'city', 'large_city']
+    },
     active: {
         type: Boolean,
         default: true

@@ -1,0 +1,31 @@
+{
+  "version": "2026-01-01",
+  "units_note": "gdk_* та limit_values — у мг/м3 (як у наказі МОЗ № 52); для розрахунків переводяться в мкг/м3 (CO — мг/м3)",
+  "records": [
+    { "pollutant": "PM2.5", "gdk_mr": null, "gdk_sd": 0.025, "hazard_class": 3,
+      "limit_values": { "daily": { "value": 0.025, "allowed_exceedances": 0 }, "annual": 0.025 },
+      "approximate": true,
+      "source": "ОРІЄНТОВНО: рекомендації ВООЗ-2005 / Порядок № 827 (в наказі МОЗ № 52 ГДК для ТЧ2,5 немає) — звірити",
+      "valid_from": "2020-01-14" },
+    { "pollutant": "PM10", "gdk_mr": null, "gdk_sd": 0.05, "hazard_class": 3,
+      "limit_values": { "daily": { "value": 0.05, "allowed_exceedances": 35 }, "annual": 0.04 },
+      "approximate": true,
+      "source": "ОРІЄНТОВНО: Порядок № 827 / Директива 2008/50/ЄС дод. XI (в наказі МОЗ № 52 ГДК для ТЧ10 немає) — звірити",
+      "valid_from": "2020-01-14" },
+    { "pollutant": "NO2", "gdk_mr": 0.2, "gdk_sd": 0.04, "hazard_class": 3,
+      "limit_values": { "hourly": { "value": 0.2, "allowed_exceedances": 18 }, "annual": 0.04 },
+      "source": "Наказ МОЗ від 14.01.2020 № 52, додаток (Азоту діоксид)", "valid_from": "2020-01-14" },
+    { "pollutant": "SO2", "gdk_mr": 0.5, "gdk_sd": 0.05, "hazard_class": 3,
+      "limit_values": { "hourly": { "value": 0.35, "allowed_exceedances": 24 }, "daily": { "value": 0.125, "allowed_exceedances": 3 } },
+      "source": "Наказ МОЗ від 14.01.2020 № 52, додаток (Ангідрид сірчистий)", "valid_from": "2020-01-14" },
+    { "pollutant": "O3", "gdk_mr": 0.16, "gdk_sd": 0.03, "hazard_class": 1,
+      "limit_values": { "max8h": { "value": 0.12, "allowed_exceedances": 25 } },
+      "source": "Наказ МОЗ від 14.01.2020 № 52, додаток (Озон); цільова величина — Порядок № 827", "valid_from": "2020-01-14" },
+    { "pollutant": "CO", "gdk_mr": 5.0, "gdk_sd": 3.0, "hazard_class": 4,
+      "limit_values": { "max8h": { "value": 10, "allowed_exceedances": 0 } },
+      "source": "Наказ МОЗ від 14.01.2020 № 52, додаток (Вуглецю оксид)", "valid_from": "2020-01-14" }
+  ],
+  "iza_k_by_class": { "1": 1.7, "2": 1.3, "3": 1.0, "4": 0.9 },
+  "iza_source": "Методичні вказівки до ЛР 3, розд. 3 (ІЗА); k_i за класом небезпеки",
+  "iza_valid_from": "2020-01-14"
+}
